@@ -1,8 +1,5 @@
 ### Note: Document is a work in progress, and is in the process of being updated.
 
-
-#Environment | World Building - Atom Workflow Test Plan
-
 1.1 Preface Information  
  - Owners/Points of Contact  
  - Resources  
