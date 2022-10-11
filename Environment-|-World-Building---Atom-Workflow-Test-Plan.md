@@ -78,28 +78,28 @@ Physical Sky
 *   Add a new entity to the level, give it a Physical Sky component
 *   Level should look similar to this:
 
-![](/download/attachments/119010660/Phys_sky.png?version=1&modificationDate=1625861580364&api=v2)
+![Phys_sky](https://user-images.githubusercontent.com/79114701/195183482-db5fa88a-53e5-4d39-9f59-f13537690c2d.png)
 
 *   Change the Sky Intensity slider and observe change in level
 
 Sky Intensity 0.65
 
-![](/download/attachments/119010660/Sky_intensity_065.png?version=1&modificationDate=1625862005596&api=v2)
+![Sky_intensity_065](https://user-images.githubusercontent.com/79114701/195183503-df69084f-5a45-4a8c-afcd-97acbc333500.png)
 
  Sky Intensity 4.5
 
-![](/download/attachments/119010660/Sky_intensity_4.5.png?version=1&modificationDate=1625862031451&api=v2)
+![Sky_intensity_4 5](https://user-images.githubusercontent.com/79114701/195183518-17142b77-510c-4772-a0f1-e9a44cf0b1cf.png)
 
 *   Change Sky back to Intensity to 4.0
 *   Change the Sun Intensity slider and observe change in level
 
 Sun Intensity 3.5
 
-![](/download/attachments/119010660/Sun_intent_3.5.png?version=1&modificationDate=1625862370829&api=v2)
+![Sun_intent_3 5](https://user-images.githubusercontent.com/79114701/195183547-f586eeb8-b3f6-42c2-9199-1ed0f0e64076.png)
 
 Sun Intensity -4
 
-![](/download/attachments/119010660/Sun_intent_neg_4.png?version=1&modificationDate=1625862392003&api=v2)
+![Sun_intent_neg_4](https://user-images.githubusercontent.com/79114701/195183555-0e65064a-edb5-4c67-93de-081c7809e7aa.png)
 
 *   Change Sun Intensity back to 8
 *   Adjust Turbidity value from 1-10, observe color change in sky
@@ -109,11 +109,8 @@ Sun Intensity -4
 *   Enable Fog
 *   Change Fog color, increase top height, and bottom height  
     Example of fog:  
-    ![](/download/attachments/119010660/Phy_sky_fog.png?version=1&modificationDate=1626209090496&api=v2)  
-      
-    
 
-  
+![Phy_sky_fog](https://user-images.githubusercontent.com/79114701/195183618-a3a5f295-f6cc-4986-8f6a-7c43ede1df68.png)          
 
 Steps to create a modular Physical Sky. (Had help from Jonny after asking why no light cam from the Physical Sky)
 
@@ -134,7 +131,7 @@ Steps to create a modular Physical Sky. (Had help from Jonny after asking why no
 
 Now you will have a modular Physical Sky, see image:
 
-![](/download/attachments/119010660/image2021-9-30_14-50-12.png?version=1&modificationDate=1633038612993&api=v2)
+![image2021-9-30_14-50-12](https://user-images.githubusercontent.com/79114701/195183793-279c75ac-9f96-4586-97f1-2e0d5fddfcb3.png)
 
 Placing multiple Diffuse GI Probes and Reflection Probes in a level 
 --------------------------------------------------------------------
@@ -165,7 +162,7 @@ Deferred Fog
 *   Change the Fog color, and adjust the Fog Start Distance to around 5 and Fog End Distance to around 15  
     Example:
 
-![](/download/attachments/119010660/Fog1.png?version=1&modificationDate=1626810024110&api=v2)
+![Fog1](https://user-images.githubusercontent.com/79114701/195183848-226c1565-2a7c-4a53-b01b-20ba3f7eb362.png)
 
 *   Turn on "Enable Fog Layer" and "Enable Turbulence Layer"
 * Change noise texture
@@ -173,19 +170,19 @@ Deferred Fog
 
 Example:
 
-![](/download/attachments/119010660/Fog2.png?version=1&modificationDate=1626911404448&api=v2)
+![Fog2](https://user-images.githubusercontent.com/79114701/195183866-6e15fcab-6898-4dac-be67-549c50641500.png)
 
 *   Adjust the "Octave Blend Factor" observe the result
 
 Example:
 
-![](/download/attachments/119010660/Fog3.png?version=1&modificationDate=1626911486364&api=v2)
+![Fog3](https://user-images.githubusercontent.com/79114701/195183894-e39fb510-a6ce-491a-84d8-b6014347292f.png)
 
 Multi-Layer Materials
 ---------------------
 In Blender, Maya or Max add Multi UVs Maps (Sets) to your mesh object.
 
-![](/download/attachments/119010660/image2021-9-30_15-54-3.png?version=1&modificationDate=1633042443953&api=v2)
+![image2021-9-30_15-54-3](https://user-images.githubusercontent.com/79114701/195183931-c9f35f19-3a52-411a-985a-1ef68bcd16cc.png)
 
 Export an .FBX
 
@@ -199,7 +196,7 @@ Launch the o3de material O3DE Material Editor
 
 Under File > New
 
-![](/download/attachments/119010660/image2021-9-30_15-58-27.png?version=1&modificationDate=1633042708238&api=v2)
+![image2021-9-30_15-58-27](https://user-images.githubusercontent.com/79114701/195183956-d35ea557-b77a-439b-a55e-a34787bc52c6.png)
 
 Select the Standard MultilayerPBR Material.
 
@@ -226,7 +223,7 @@ Decals
 
 Example:
 
-![](/download/attachments/119010660/Decal1.png?version=1&modificationDate=1626304495959&api=v2)
+![Decal1](https://user-images.githubusercontent.com/79114701/195183981-82a9bb42-1506-4074-bf47-16ddd38fa078.png)
 
 *   Adjust Attenuation Angle observe change in icon (should become more opaque at lower values)
 *   Adjust Opacity observe change in icon (should become more opaque/transparent up to the limit of Attenuation Angle)
@@ -236,4 +233,4 @@ Example:
 
 Example:
 
-![](/download/attachments/119010660/Decal2.png?version=1&modificationDate=1626305066567&api=v2)
+![Decal2](https://user-images.githubusercontent.com/79114701/195184008-ce8a541b-cd1d-49f4-8bfe-13c2b644bce3.png)
