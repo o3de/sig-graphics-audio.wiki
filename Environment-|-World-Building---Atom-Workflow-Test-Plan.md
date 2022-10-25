@@ -212,7 +212,7 @@ Select the Standard MultilayerPBR Material.
 Decals
 ------
 
-*   Use AtomSampleViewer as the active project.
+*   Use AutomatedTesting as the active project.
 *   Launch Editor, create a new level
 *   Add an entity, and assign a mesh component to it
 *   Assign the cone.fbx to the mesh component, and give it a non-reflective material
