@@ -54,7 +54,7 @@ Document
 *   Document main window class extends the base atom tools main window with default menus for creating, opening, and interacting with multiple documents whose views are organized using tabs.
 *   Document main window provides functions that can be overridden for creating an application specific views of its documents data.
 
-https://github.com/o3de/sig-graphics-audio/wiki/Atom-Tools-Framework-Document-System-Notes
+https://github.com/o3de/sig-graphics-audio/wiki/Atom-Tools-Framework-Document-System
 
 Debug
 -----
