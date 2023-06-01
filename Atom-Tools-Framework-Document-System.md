@@ -1,11 +1,3 @@
-Atom Tools Framework
-
-https://github.com/o3de/o3de/tree/development/Gems/Atom/Tools/AtomToolsFramework
-
-Atom Tools Framework provides many utilities, classes, and systems that simplify building tools with consistent features and workflows. The initial code was extracted from the Material Editor, refactored, and standardized to be shared between tools. This accelerates building new tools and promotes sharing established patterns, UI, UX, and workflows. Application specific UI, menu, and toolbar customizations and extensions can be added on top of the default configuration.
-
-All of the current atom tools are built on this framework. Each tool only overrides and implements a minimal amount of application specific code. All tools benefit from fixes, features, and other improvements made to the framework. It is critical to understand how other tools might be impacted when making changes to the framework. Perform automated and manual testing of other tools where possible. If a change or feature is not universally applicable, generic, or useful to future tools, it’s probably best to keep it in your tool’s project.
-
 Document System
 
 https://github.com/o3de/o3de/tree/development/Gems/Atom/Tools/AtomToolsFramework/Code/Include/AtomToolsFramework/Document
