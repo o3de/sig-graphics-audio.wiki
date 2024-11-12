@@ -36,5 +36,25 @@ Since Dawn is not a 3rd party lib yet, CMake is expecting a folder where the Daw
 
 `cmake -B build/windows -S . -G "Visual Studio 17" -DCMAKE_PREFIX_PATH=D:\Dawn\install\Release`
 
+## Building Shaders
+
+WebGPU only accepts shaders written in WGSL. Atom shaders are written in HLSL, so we will need to translate the shaders into the proper format. In order to get to WGSL, we first need to transform from HLSL to SPIR-V. Luckily we already have DXC for doing this translation (used for Vulkan shaders). Then, we will need to use Tint (an offline compiler that is part of Dawn) in order to translate from SPIR-V to WGSL.
+
+To build Tint, you will need to go back to the Dawn project, and compile the "tint_cmd_tint_cmd" project. A small modification is needed since Tint doesn't support allowing features when compiling a shader through command line (https://issues.chromium.org/issues/368289749). Go to the src/tint/lang/spirv/reader/ast_parser/parse.cc file and below "allowed_features.extensions.insert(wgsl::Extension::kChromiumDisableUniformityAnalysis);" enable all extensions:
+ 
+`allowed_features.features.insert(wgsl::LanguageFeature::kPacked4X8IntegerDotProduct);`
+
+`allowed_features.features.insert(wgsl::LanguageFeature::kPointerCompositeAccess);`
+
+`allowed_features.features.insert(wgsl::LanguageFeature::kReadonlyAndReadwriteStorageTextures);`
+
+`allowed_features.features.insert(wgsl::LanguageFeature::kUnrestrictedPointerParameters);`
+
+After building the project, there should be a tint.exe along with a webgpu_dawn.dll file. Copy both files into a "path/to/AssetProcessor/Builders/Tint" folder (you will need to create the Tint folder). This is the expected location that AssetProcessor will look for the Tint compiler (this will be done automatically once Tint is a 3rd party).
+
+## RHI supported features
+
+
+
 
 
