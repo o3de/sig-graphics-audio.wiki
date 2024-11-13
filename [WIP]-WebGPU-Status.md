@@ -96,7 +96,7 @@ The following classes have been implemented:
 
 Since WebGPU must run on multiple render APIs (DX12, Metal, Vulkan, etc) some concession have been done in favor of portability. The following is some of those limitations that affect Atom the most:
 
-1. Multithreading is not supported (YET): WebGPU is single threaded in the browser, so no WebGPU calls can be done from different threads. This means all command list must be recorded from the same thread, all texture and buffer uploads must be from the render thread.
+1. Multithreading rendering is not supported (YET): WebGPU is single threaded in the browser, so no WebGPU calls can be done from different threads. This means all command list must be recorded from the same thread, all texture and buffer uploads must be from the render thread.
 > Workaround: Disable command list recording, SRG compiling, async upload, queue submission from operating in a different thread. All of these operations must be done from the render thread.
 
 2. Only one queue is available (YET): WebGPU only has one queue that is in charge of all graphics, compute and copy operations.
@@ -125,7 +125,7 @@ Since WebGPU must run on multiple render APIs (DX12, Metal, Vulkan, etc) some co
 * 8 storage textures per stage
 * 12 uniform buffers per stage
 
-> Workaround: Since there's not a lot space for resources, multiple features have to be disabled in order to accommodate the limiting space. The WebGPU headers contains the disabled features
+> Workaround: Since there's not a lot space for resources, multiple features have to be disabled in order to accommodate the limiting space. The WebGPU AzslcHeaders.azsli header contains the disabled features
 >* #define ENABLE_POLYGON_LTC_LIGHTS 0
 >* #define ENABLE_QUAD_LIGHTS 0
 >* #define ENABLE_SPHERE_LIGHTS 0
@@ -143,6 +143,74 @@ Since WebGPU must run on multiple render APIs (DX12, Metal, Vulkan, etc) some co
 >* define ENABLE_LINEAR_DEPTH 0
 >* define ENABLE_LIGHT_CULLING 0
 >* define ENABLE_FULLSCREEN_SHADOW 0
+
+# Testing
+
+## AtomSamplerViewer 
+The best way to test WebGPU is using the AtomSamplerViewer project (https://github.com/o3de/o3de-atom-sampleviewer). This project contains multiple RHI samples that test different features. The following samples are working at some capacity:
+
+1. RHI/Compute
+
+![image](https://github.com/user-attachments/assets/cc2a7c45-7425-4a93-9986-5da7550b88d9)
+
+2. RHI/CopyQueue
+
+![image](https://github.com/user-attachments/assets/eba5221a-d0e6-4817-b951-042171f996ac)
+
+3. RHI/InputAssembly
+
+![image](https://github.com/user-attachments/assets/c81b3b5f-2890-4be5-b68c-0c0f0e05c497)
+
+4. RHI/MSAA
+
+![image](https://github.com/user-attachments/assets/4ff1a0b3-e27c-4cd6-9cd3-2afd8540cb5c)
+
+5. RHI/MultipleViews
+
+![image](https://github.com/user-attachments/assets/9df833f6-2a14-4b2c-af28-af6fb987c3f5)
+
+6. RHI/MultiRenderTarget
+
+![image](https://github.com/user-attachments/assets/9d1f0a14-cb58-468a-affa-6d210d83ea52)
+
+7. RHI/MultiViewportSwapchainComponent
+
+![image](https://github.com/user-attachments/assets/3428c38b-f05d-4d56-b28e-f16c6649028b)
+
+8. RHI/Stencil
+
+![image](https://github.com/user-attachments/assets/e341475d-0ea6-478d-9c52-2d9f93da8614)
+
+9. RHI/Swapchain
+
+![image](https://github.com/user-attachments/assets/c8e1657f-6aaf-4ed7-9bad-c76342764524)
+
+10. RHI/Texture
+
+![image](https://github.com/user-attachments/assets/2af9a8cd-21e3-4ad6-a33c-b500c875a687)
+
+11. RHI/Texture3D
+
+![image](https://github.com/user-attachments/assets/f8bb2d18-dbf7-42d2-acd6-cb6c081793f3)
+
+12. RHI/TextureArray
+
+![image](https://github.com/user-attachments/assets/a885c897-9780-4e0d-b9e2-f99ba78a5817)
+
+13. RHI/TextureMap
+
+![image](https://github.com/user-attachments/assets/d1886eb5-0853-4941-a4c9-ebc5857fca06)
+
+14. RHI/Triangle
+
+![image](https://github.com/user-attachments/assets/30d27815-797d-456a-840c-d1726dd0ebfe)
+
+15. RHI/TrianglesConstantBuffer
+
+![image](https://github.com/user-attachments/assets/c9e67593-6e47-4597-8595-37685f90709e)
+
+
+
 
 
 
