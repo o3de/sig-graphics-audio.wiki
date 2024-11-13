@@ -144,6 +144,8 @@ Since WebGPU must run on multiple render APIs (DX12, Metal, Vulkan, etc) some co
 >* define ENABLE_LIGHT_CULLING 0
 >* define ENABLE_FULLSCREEN_SHADOW 0
 
+> For handling the limited number of SRG slots, the merging of SRGs approach is used. This is the same solution that was adopted for Vulkan on Android, where the number of slots for SRG is also limited.
+
 # Testing
 
 ## AtomSamplerViewer 
@@ -208,6 +210,10 @@ The best way to test WebGPU is using the AtomSamplerViewer project (https://gith
 15. RHI/TrianglesConstantBuffer
 
 ![image](https://github.com/user-attachments/assets/c9e67593-6e47-4597-8595-37685f90709e)
+
+## Pipeline support
+
+Currently the WebGPU implementation is not able to run any of the included pipelines with o3de. The latest progress was done using a simple pipeline with only the forward pass. The implementation was able to render without validation errors but multiple rendering artifacts were present. The simplest way to create a pipeline is modifying the mobile one and removing everything that is not needed. You can also set the initial pipeline setting the r_renderPipelinePath CVAR.
 
 
 
